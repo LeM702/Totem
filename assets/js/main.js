@@ -1,6 +1,6 @@
 /* Tôtem · illustrations, contact et animations */
 // À compléter : l'adresse de contact de l'équipe
-const CONTACT_URL = 'mailto:VOTRE-ADRESSE@exemple.fr';
+const CONTACT_URL = 'mailto:contact@exemple.fr';
 document.querySelectorAll('.js-contact').forEach(a=>{a.href=CONTACT_URL;});
 
 // Illustration : Léa devant un tableau flou
