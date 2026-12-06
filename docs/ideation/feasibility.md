@@ -194,7 +194,7 @@ Le test des couleurs est moins risqué : un test calibré peut atteindre ce nive
 
 ## Annexe : compléments du cadrage
 
-Le dossier de cadrage tient sur une page. Cette annexe reprend ses détails.
+Le dossier de cadrage (`framing.md`) tient sur une page. Cette annexe reprend ses détails : la validation terrain (A), puis le problème, les personas et les alternatives (B).
 
 ### A. La validation terrain
 
@@ -207,7 +207,7 @@ Nous ne pouvons pas mener d'entretiens pour l'instant. Les hypothèses du cadrag
 
 **Objectif :** 29 rencontres (15 parents, 5 enseignants pour vérifier H1 côté école, 6 professionnels, 3 financeurs), chacune notée anonymement dans `field-evidence/`. Si H1 tombe, nous révisons le problème avant de défendre la solution.
 
-### B. Le problème et les alternatives, en détail
+### B. Le problème, les personas et les alternatives, en détail
 
 - **Des délais discutés.** 80 jours en moyenne chez l'ophtalmologiste selon la DREES (2016-2017) [S-3], 19 jours de médiane pour un contrôle selon le syndicat des ophtalmologistes (2024) [S-29], 3,3 mois selon des parents d'enfants de 3 à 10 ans, dont 67 % jugent ce délai acceptable (2025) [S-30]. Le délai seul ne fonde donc pas le problème : c'est le repérage qui manque.
 - **Des parents mieux informés, sans savoir quoi faire.** 47 % des parents d'enfants de 3 à 10 ans connaissent les facteurs de risque de la myopie, contre 23 % en 2018 [S-30], ce qui ne dit pas quand s'inquiéter ni qui consulter (H1).
@@ -216,6 +216,8 @@ Nous ne pouvons pas mener d'entretiens pour l'instant. Les hypothèses du cadrag
 - **Mon espace santé** propose désormais un carnet de santé numérique de l'enfant, des rappels ciblés et des contenus de prévention aux âges clés [S-34]. Le profil est créé automatiquement à la naissance, sauf opposition des parents [S-35].
 - **DigiVis et Peek Acuity** ont été évalués chez l'enfant [S-8][S-9]. DigiVis passe par un service de soins [S-27] ; Peek Acuity existe en version grand public gratuite sur Android, non certifiée, menée par un tiers et fiable surtout dès 6 ans selon l'éditeur, sans enregistrer les résultats [S-41].
 - **Ne rien faire** reste l'alternative la plus simple, puisque l'enfant se plaint rarement ; le risque est un trouble découvert tard (H1).
-- **Détails des chiffres :** l'enquête de CM2 date de 2015 (élèves de 10–11 ans), avec 5 % hors éducation prioritaire [S-1] ; la vue n'est qu'un point parmi d'autres des examens obligatoires [S-4] ; l'enfant se plaint rarement, puisqu'il ne sait pas que les autres voient mieux (à confirmer).
+- **Chiffres complets.** En CM2 (2015, élèves de 10–11 ans), 6 % des élèves sans lunettes avaient une anomalie de la vision de loin, 9 % en éducation prioritaire contre 5 % ailleurs [S-1]. Les examens obligatoires chez le médecin ont lieu à 6 ans, puis entre 8 et 9 ans, et la vue n'y est qu'un point parmi d'autres [S-4]. L'enfant se plaint rarement, puisqu'il ne sait pas que les autres voient mieux (à confirmer).
+- **Personas en détail.** P1 remarque parfois que l'enfant plisse les yeux ou s'approche de l'écran ; il cherche le soir sur internet, demande à l'enseignant, attend la visite scolaire, fait un test en magasin ou en ligne, ou attend ; l'appli de l'OMS (WHOeyes) vise les plus de 8 ans [S-33]. P2 (médecin traitant, ophtalmologiste, orthoptiste) a peu de temps pour trier les demandes (hypothèse). P3 : côté mutuelles, la seule prévention que la DREES chiffre est l'achat de vaccins, moins de 200 M€ en 2022 [S-18].
+- **Autres alternatives.** L'opticien (test en magasin, alternative indirecte) est proche et sans rendez-vous, mais ne remplace pas un examen médical et ne suit pas l'enfant (à vérifier). Les applis « type Ishihara » et les tests en ligne d'opticiens sont gratuits et immédiats, mais ne suivent pas l'enfant et n'orientent pas (à vérifier). Ni Peek Acuity ni WHOeyes n'orientent selon l'âge (à vérifier).
 - **Segments suivants :** les adultes de plus de 40 ans (presbytie), puis les seniors et les aidants.
 - **Indicateurs du bénéfice :** délai entre le premier doute et le rendez-vous, part des orientations jugées utiles par le professionnel.
