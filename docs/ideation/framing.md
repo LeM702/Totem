@@ -1,5 +1,7 @@
 # Tôtem · Dossier de cadrage
 
+> Sources : [field-evidence/sources_framing.md](field-evidence/sources_framing.md). Aucune rencontre de terrain n'a encore eu lieu : ce que les sources ne prouvent pas est écrit comme une hypothèse (partie 5).
+
 ## 1. Le problème central
 
 **Entre 6 et 8 ans, un trouble de la vue peut passer inaperçu : l'enfant s'en plaint rarement, puisqu'il ne sait pas que les autres voient mieux (à confirmer en entretien), et le repérage officiel a des trous. Notre hypothèse principale (H1) est que les parents ne savent ni quand s'inquiéter, ni à qui s'adresser.**

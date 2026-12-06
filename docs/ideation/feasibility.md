@@ -1,5 +1,7 @@
 # Tôtem · Étude de faisabilité
 
+> Sources : [field-evidence/sources_feasibility.md](field-evidence/sources_feasibility.md). Les hypothèses économiques sont notées [E-x] (partie 3.1).
+
 **Verdict.** Tôtem est faisable comme outil de **repérage et d'orientation**, pas comme outil de diagnostic. Il faut trois conditions :
 1. prouver qu'une mesure faite à la maison ne rassure pas à tort, ce qui est l'hypothèse la plus risquée (partie 5) ;
 2. garder les données de santé sur l'appareil, pour rester à la portée de nos moyens ;
