@@ -1,4 +1,4 @@
-const CONTACT_URL = 'anne-cecile.batchami-nyafeu@epitech.eu';
+const CONTACT_URL = 'mailto:anne-cecile.batchami-nyafeu@epitech.eu';
 document.querySelectorAll('.js-contact').forEach(a=>{a.href=CONTACT_URL;});
 
 // Illustration : Léa devant un tableau flou
